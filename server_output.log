@@ -1,0 +1,9 @@
+Departure time set to: 2026-07-13T22:00:00-05:00
+[SIM] Occasional random drift triggered at step 2
+[SIM] Occasional random drift triggered at step 28
+Generated ant-crawl test route: Start(55.9800, -98.1200) -> End(56.0653, -98.2004) over 30 steps
+Starting Olson's Adventure Map server on port 8080...
+[2026-07-26T21:30:25Z] Polling Garmin KML feed...
+Test KML served. Advanced test step to 1/29
+No new points found in this poll.
+signal: terminated
