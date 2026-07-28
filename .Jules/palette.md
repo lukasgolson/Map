@@ -1,3 +1,7 @@
 ## 2023-10-27 - Custom Progress Bars Accessibility
 **Learning:** Found that custom visual progress and battery bars built with `<div>` elements were completely opaque to screen readers. We must explicitly set `role="progressbar"`, `aria-label`, `aria-valuemin`, `aria-valuemax` in the HTML, and dynamically update `aria-valuenow` via JavaScript (`app.js`) to maintain screen reader accessibility. Also, using `:focus-visible` ensures clear keyboard accessibility indicators without displaying persistent outlines for mouse users.
 **Action:** Always add ARIA properties and `aria-valuenow` logic to custom data visualization/progress bars. Use `:focus-visible` with a theme-appropriate color (`var(--neon-cyan)`) for interactive elements.
+
+## 2026-07-28 - Dynamic Button and Status Text Accessibility
+**Learning:** Found that using static `aria-label` attributes on buttons with dynamic text (like state toggles for Follow, SFX, Music) overrides their internal text, hiding real-time state changes from screen readers. Additionally, emojis inside these buttons need `aria-hidden="true"` to prevent confusing readouts. Finally, dynamically updated text elements (like status messages) require `aria-live="polite"` and `aria-atomic="true"` to announce changes automatically.
+**Action:** Remove static `aria-label` from buttons whose inner text changes dynamically. Add `aria-hidden="true"` to decorative elements within them. Use `aria-live="polite"` and `aria-atomic="true"` on status text containers that update asynchronously.
